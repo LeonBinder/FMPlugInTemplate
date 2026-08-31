@@ -1,4 +1,4 @@
-# ... FileMaker PlugIn - CASCINATION
+# ... FileMaker PlugIn
 ![](https://img.shields.io/badge/FileMaker-gray)
 ![](https://img.shields.io/badge/PlugIn-black)
 ![](https://img.shields.io/badge/C++-F34B7D) <br>
